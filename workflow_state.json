@@ -1,0 +1,36 @@
+{
+  "app_name": "Apigee Developer Research & Insights Agent",
+  "agents": {
+    "docs_release_notes_analyst": {
+      "agent_id": "699959167929f75fa2684e85",
+      "name": "Docs & Release Notes Analyst",
+      "role": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "community_blog_analyst": {
+      "agent_id": "69995916f43190cdde849715",
+      "name": "Community & Blog Analyst",
+      "role": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "research_orchestrator": {
+      "agent_id": "69995931cfb4f05aa49ea8cc",
+      "name": "Research Orchestrator",
+      "role": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "699959167929f75fa2684e85",
+        "69995916f43190cdde849715"
+      ]
+    }
+  },
+  "primary_agent_id": "69995931cfb4f05aa49ea8cc",
+  "response_schemas": [
+    "response_schemas/docs_release_notes_analyst_response.json",
+    "response_schemas/community_blog_analyst_response.json",
+    "response_schemas/research_orchestrator_response.json"
+  ]
+}

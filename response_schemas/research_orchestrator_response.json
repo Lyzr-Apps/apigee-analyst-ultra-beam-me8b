@@ -1,0 +1,104 @@
+{
+  "agent_name": "Research Orchestrator",
+  "agent_id": "69995931cfb4f05aa49ea8cc",
+  "description": "Coordinates the two research sub-agents, merges their findings, synthesizes a unified trend analysis report with actionable insights on API patterns, performance metrics, and best practices",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "research_topic": "string",
+    "focus_area": "string",
+    "key_findings": [
+      {
+        "title": "string",
+        "detail": "string",
+        "tags": [
+          "string"
+        ],
+        "confidence": "string",
+        "source": "string"
+      }
+    ],
+    "emerging_patterns": [
+      {
+        "pattern_name": "string",
+        "description": "string",
+        "adoption_level": "string",
+        "relevance": "string",
+        "source": "string"
+      }
+    ],
+    "performance_insights": [
+      {
+        "metric": "string",
+        "insight": "string",
+        "recommendation": "string",
+        "source": "string"
+      }
+    ],
+    "actionable_recommendations": [
+      {
+        "recommendation": "string",
+        "priority": "string",
+        "rationale": "string",
+        "effort": "string"
+      }
+    ],
+    "sources": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "executive_summary": "2-3 sentence overview of the research findings",
+    "research_topic": "The research topic that was analyzed",
+    "focus_area": "The focus area of the research",
+    "key_findings": [
+      {
+        "title": "sample string",
+        "detail": "sample string",
+        "tags": [
+          "sample string"
+        ],
+        "confidence": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "emerging_patterns": [
+      {
+        "pattern_name": "sample string",
+        "description": "sample string",
+        "adoption_level": "sample string",
+        "relevance": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "performance_insights": [
+      {
+        "metric": "sample string",
+        "insight": "sample string",
+        "recommendation": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "actionable_recommendations": [
+      {
+        "recommendation": "sample string",
+        "priority": "sample string",
+        "rationale": "sample string",
+        "effort": "sample string"
+      }
+    ],
+    "sources": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

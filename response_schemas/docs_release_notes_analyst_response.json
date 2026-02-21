@@ -1,0 +1,80 @@
+{
+  "agent_name": "Docs & Release Notes Analyst",
+  "agent_id": "699959167929f75fa2684e85",
+  "description": "Searches and summarizes the latest Apigee official documentation, release notes, and changelogs for new features, deprecations, and performance-related updates",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "findings_summary": "string",
+    "new_features": [
+      {
+        "title": "string",
+        "description": "string",
+        "source": "string",
+        "impact": "string"
+      }
+    ],
+    "deprecations": [
+      {
+        "feature": "string",
+        "timeline": "string",
+        "migration_path": "string",
+        "source": "string"
+      }
+    ],
+    "performance_updates": [
+      {
+        "metric": "string",
+        "detail": "string",
+        "source": "string"
+      }
+    ],
+    "architecture_guidance": [
+      {
+        "pattern": "string",
+        "recommendation": "string",
+        "source": "string"
+      }
+    ],
+    "sources": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "findings_summary": "A concise summary of all documentation findings",
+    "new_features": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "source": "sample string",
+        "impact": "sample string"
+      }
+    ],
+    "deprecations": [
+      {
+        "feature": "sample string",
+        "timeline": "sample string",
+        "migration_path": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "performance_updates": [
+      {
+        "metric": "sample string",
+        "detail": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "architecture_guidance": [
+      {
+        "pattern": "sample string",
+        "recommendation": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "sources": [
+      "sample string"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "agent_name": "Community & Blog Analyst",
+  "agent_id": "69995916f43190cdde849715",
+  "description": "Searches and summarizes Apigee community forums, developer blogs, and technical articles for emerging API patterns, architectural discussions, and practitioner best practices",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "community_summary": "string",
+    "emerging_patterns": [
+      {
+        "pattern_name": "string",
+        "description": "string",
+        "adoption_level": "string",
+        "source": "string"
+      }
+    ],
+    "best_practices": [
+      {
+        "practice": "string",
+        "rationale": "string",
+        "source": "string"
+      }
+    ],
+    "common_pitfalls": [
+      {
+        "issue": "string",
+        "solution": "string",
+        "source": "string"
+      }
+    ],
+    "performance_tips": [
+      {
+        "tip": "string",
+        "detail": "string",
+        "source": "string"
+      }
+    ],
+    "community_discussions": [
+      {
+        "topic": "string",
+        "consensus": "string",
+        "source": "string"
+      }
+    ],
+    "sources": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "community_summary": "A concise summary of all community and blog findings",
+    "emerging_patterns": [
+      {
+        "pattern_name": "sample string",
+        "description": "sample string",
+        "adoption_level": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "best_practices": [
+      {
+        "practice": "sample string",
+        "rationale": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "common_pitfalls": [
+      {
+        "issue": "sample string",
+        "solution": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "performance_tips": [
+      {
+        "tip": "sample string",
+        "detail": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "community_discussions": [
+      {
+        "topic": "sample string",
+        "consensus": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "sources": [
+      "sample string"
+    ]
+  }
+}
